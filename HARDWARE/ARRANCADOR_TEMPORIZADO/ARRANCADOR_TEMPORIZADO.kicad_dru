@@ -1,0 +1,4 @@
+(version 1)
+(rule "Solo cobre inferior"
+  (layer "F.Cu")
+  (constraint disallow track))

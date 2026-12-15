@@ -1,0 +1,430 @@
+(footprint "DIP-14_W7.62mm_Socket_LongPads"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "14-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils), Socket, LongPads")
+	(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil Socket LongPads")
+	(property "Reference" "REF**"
+		(at 3.81 -2.33 0)
+		(layer "F.SilkS")
+		(uuid "1c2f9b80-cf5c-4744-b1b0-ef233d4f907e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CD4093BE"
+		(at 3.81 17.57 0)
+		(layer "F.Fab")
+		(uuid "1dbb052e-c9f2-456b-80fa-db3fff3284a4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/CD4093BE_Texas_Instruments.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "69e9c50d-d290-4d7b-a42b-bcde00cf9ea7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "4-ch, 2-input, 3-V to 18-V NAND gates with Schmitt-Trigger inputs"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fd6e5671-a1ef-4c2a-ae7e-7e0198e704aa")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "package/DIP/legacy"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "adc21f42-8801-428f-b54d-64d78fe78453")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/CD4093BE_Texas_Instruments.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bf9ef9e0-179c-49eb-bd15-4d4ee99a8b2a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER" "Texas Instruments"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "412f5889-6675-45a1-b202-3a8aa5b1b851")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "CD4093BE"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "557fd461-9b4a-4645-bd4e-dfbb05ab9b97")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Package" "PDIP-14 Texas Instruments"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bd6f508e-e33f-4c17-b2c8-0297cde39590")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SOURCE_URL" "https://www.snapeda.com/parts/CD4093BE/Texas+Instruments/view-part/"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e7009458-8e11-4dc6-9ccb-dd69f919ec9c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "/")
+	(sheetfile "PAUTA_PROJECT.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 1.56 -1.33)
+		(end 1.56 16.57)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f66fc97d-78c7-4186-8509-45b2ec2d2d04")
+	)
+	(fp_line
+		(start 1.56 16.57)
+		(end 6.06 16.57)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0aee08f6-495f-4356-8af8-3f12103e5bf3")
+	)
+	(fp_line
+		(start 2.81 -1.33)
+		(end 1.56 -1.33)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3b761526-39cc-46ac-8e22-d094879ced63")
+	)
+	(fp_line
+		(start 6.06 -1.33)
+		(end 4.81 -1.33)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "574b257b-b06d-4184-a152-7e3e946ccf8e")
+	)
+	(fp_line
+		(start 6.06 16.57)
+		(end 6.06 -1.33)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3c8620b9-8092-40d0-b55f-f2c060ba1bc6")
+	)
+	(fp_rect
+		(start -1.44 -1.39)
+		(end 9.06 16.63)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "5726130f-e082-4a98-b59e-321dcb1445ef")
+	)
+	(fp_arc
+		(start 4.81 -1.33)
+		(mid 3.81 -0.33)
+		(end 2.81 -1.33)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "977ab1cb-87ca-4b42-9539-b779a6b3e3fc")
+	)
+	(fp_rect
+		(start -1.52 -1.59)
+		(end 9.14 16.82)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "026e7a86-3144-49fa-82d6-8e28a6f81e8a")
+	)
+	(fp_line
+		(start 0.635 -0.27)
+		(end 1.635 -1.27)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c56e79e8-9ece-4229-9c7f-6d8509bb53f2")
+	)
+	(fp_line
+		(start 0.635 16.51)
+		(end 0.635 -0.27)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "10c3e5fe-7e86-4c40-8836-2746dcbefbf2")
+	)
+	(fp_line
+		(start 1.635 -1.27)
+		(end 6.985 -1.27)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4b6f1133-a065-47e6-a61e-b9f652065e61")
+	)
+	(fp_line
+		(start 6.985 -1.27)
+		(end 6.985 16.51)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "be4eb46a-c9a5-4a3d-9410-b3d96d5b85bf")
+	)
+	(fp_line
+		(start 6.985 16.51)
+		(end 0.635 16.51)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "eb6c46f6-3977-4e40-8650-fe9358f3ab22")
+	)
+	(fp_rect
+		(start -1.27 -1.33)
+		(end 8.89 16.57)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "cc10d277-22c0-44e0-a3e9-a4a6a7037d73")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 3.81 7.62 90)
+		(layer "F.Fab")
+		(uuid "e1df6813-5fa9-4c09-b62e-cc7da22a8fc4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(point
+		(at 73.9234 46.9476)
+		(size 1.27)
+		(layer "F.Fab")
+		(uuid "f0cfcb2c-8a72-45ce-978e-d0d524daeedc")
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 2.4 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15625)
+		(uuid "aafa5809-f3ee-43ee-9856-16168ab939e2")
+	)
+	(pad "2" thru_hole oval
+		(at 0 2.54)
+		(size 2.4 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "244cacc2-0834-4f96-976a-b2ebf20ee84b")
+	)
+	(pad "3" thru_hole oval
+		(at 0 5.08)
+		(size 2.4 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1e2836bc-22ec-4629-8ff4-4fbe82ff6e20")
+	)
+	(pad "4" thru_hole oval
+		(at 0 7.62)
+		(size 2.4 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5741d2ef-abe9-4a39-a0e7-e1163bd9ab95")
+	)
+	(pad "5" thru_hole oval
+		(at 0 10.16)
+		(size 2.4 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "28b4f12d-164c-4fa5-8287-27db753fb986")
+	)
+	(pad "6" thru_hole oval
+		(at 0 12.7)
+		(size 2.4 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0609098e-20d8-427f-b109-106bcf34e520")
+	)
+	(pad "7" thru_hole oval
+		(at 0 15.24)
+		(size 2.4 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7950a796-c6b9-45aa-af5e-e1bfa2f8f3b8")
+	)
+	(pad "8" thru_hole oval
+		(at 7.62 15.24)
+		(size 2.4 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "08422a21-7873-4449-997e-700267c15729")
+	)
+	(pad "9" thru_hole oval
+		(at 7.62 12.7)
+		(size 2.4 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7914e36d-d6df-4a98-82cf-590a4543ab19")
+	)
+	(pad "10" thru_hole oval
+		(at 7.62 10.16)
+		(size 2.4 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "66f934ab-9d06-4721-aad0-0857ba38897c")
+	)
+	(pad "11" thru_hole oval
+		(at 7.62 7.62)
+		(size 2.4 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "75ef48bc-f522-4ab5-90c4-7c45e73b64fa")
+	)
+	(pad "12" thru_hole oval
+		(at 7.62 5.08)
+		(size 2.4 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c9772fb7-1e01-4f0b-83ea-247ff79f5ec1")
+	)
+	(pad "13" thru_hole oval
+		(at 7.62 2.54)
+		(size 2.4 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ca3dfb28-4aef-41bb-9746-df68bb391c97")
+	)
+	(pad "14" thru_hole oval
+		(at 7.62 0)
+		(size 2.4 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "dde4274a-00d6-48d9-96f3-7522e690b931")
+	)
+	(embedded_fonts no)
+	(model "D:/PROYECTO MOTOR/LIBRERIAS/3dmodels/1-2199298-3.step"
+		(offset
+			(xyz 4 -7.5 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+	(model "D:/PROYECTO MOTOR/LIBRERIAS/3dmodels/DIP-14_W7.62mm.step"
+		(offset
+			(xyz 0 0 4)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

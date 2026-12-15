@@ -1,0 +1,326 @@
+(footprint "SW_100SP1T1B1M1QEH"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -3.425 -4.915 0)
+		(layer "F.SilkS")
+		(uuid "1dee58c2-0755-4c1f-8b85-a21f66fd7ce4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "100SP1T1B1M1QEH"
+		(at 4.83 5.315 0)
+		(layer "F.Fab")
+		(uuid "beedf77c-ba5d-4e0b-bb6c-48b99209e5a3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://configured-product-images.s3.amazonaws.com/2D/specs/100SP1T1B1M1QEH.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b26d83b2-6071-4aa6-897d-ad5ee0cba81f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "TOGGLE, 5A, 120VAC/28VDC SPDT, On-On, Panel Mount"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "69057321-5993-4c91-aed3-a4f61a453cd4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "DATASHEET_URL" "https://configured-product-images.s3.amazonaws.com/2D/specs/100SP1T1B1M1QEH.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bd0788c2-39c0-4cae-afbe-fb753a9c3af2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER" "E-Switch"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f0ed9bd3-9bd9-4cc2-afcb-c967e61e271f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MAXIMUM_PACKAGE_HEIGHT" "30.21 mm"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "630d5425-d33e-4565-9982-5f6a801616af")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "100SP1T1B1M1QEH"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e5d092cf-6497-471f-a131-c2d953689ee4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PARTREV" "D"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b7e974cd-37ea-4335-bb5a-d7db3ef15926")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SOURCE_URL" "https://www.snapeda.com/parts/100SP1T1B1M1QEH/E-Switch/view-part/"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "64205765-dcef-4354-9277-d4779250ce7b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "STANDARD" "IPC 7351B"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5a93b817-e61a-4928-9093-c47c0acf74b9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "/")
+	(sheetfile "PAUTA_PROJECT.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -6.35 -3.43)
+		(end 6.35 -3.43)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "450471f6-8d54-4efd-aef6-87d7177273f2")
+	)
+	(fp_line
+		(start -6.35 3.43)
+		(end -6.35 -3.43)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "55fe0cc0-b063-4955-a9a7-bf79d66f2ade")
+	)
+	(fp_line
+		(start 6.35 -3.43)
+		(end 6.35 3.43)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "89af8816-628d-441e-bf5c-cc6f0eea0675")
+	)
+	(fp_line
+		(start 6.35 3.43)
+		(end -6.35 3.43)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4ff594cc-7f7e-4bec-9479-1bd05d2953f8")
+	)
+	(fp_circle
+		(center -4.7 4.1)
+		(end -4.6 4.1)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "87794cb4-2ebf-492c-81ad-c25d048e9a61")
+	)
+	(fp_line
+		(start -6.6 -3.68)
+		(end -6.6 3.68)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2ebcc440-f0a0-4474-a183-2ad720b36158")
+	)
+	(fp_line
+		(start -6.6 3.68)
+		(end 6.6 3.68)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "93fee9a3-0374-411d-8c82-aac4f5a6b7a8")
+	)
+	(fp_line
+		(start 6.6 -3.68)
+		(end -6.6 -3.68)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e7f90a74-e4c8-42ee-b88b-75bbca9c3113")
+	)
+	(fp_line
+		(start 6.6 3.68)
+		(end 6.6 -3.68)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1e2e88fd-b775-45c7-91ff-1f83dacffe0f")
+	)
+	(fp_line
+		(start -6.35 -3.43)
+		(end 6.35 -3.43)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0f349507-b91f-4f02-9563-8b136dcc6259")
+	)
+	(fp_line
+		(start -6.35 3.43)
+		(end -6.35 -3.43)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6957105e-d756-4caf-bfc5-8eba93f88d87")
+	)
+	(fp_line
+		(start 6.35 -3.43)
+		(end 6.35 3.43)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6e44801c-b430-459b-a0e9-346972c17db9")
+	)
+	(fp_line
+		(start 6.35 3.43)
+		(end -6.35 3.43)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c59ea4b4-5950-4688-80b6-6f8c588f11aa")
+	)
+	(fp_circle
+		(center -4.7 4.1)
+		(end -4.6 4.1)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b4a62bf2-31d2-47dc-bb1e-631f87d1577a")
+	)
+	(pad "1" thru_hole oval
+		(at -4.7 0)
+		(size 1.81 3.62)
+		(drill oval 0.91 2.94)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "c4a5c8ac-1945-496d-8903-07a83e3325e4")
+	)
+	(pad "2" thru_hole oval
+		(at 0 0)
+		(size 1.81 3.62)
+		(drill oval 0.91 2.94)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "25385a6d-ea78-4e3e-910a-ab0b2245e4d1")
+	)
+	(pad "3" thru_hole oval
+		(at 4.7 0)
+		(size 1.81 3.62)
+		(drill oval 0.91 2.94)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "d564663b-1f8a-4993-8e51-5675f8cf11bc")
+	)
+	(embedded_fonts no)
+	(model "D:/PROYECTO MOTOR/LIBRERIAS/3dmodels/100SP1T1B1M1QEH.step"
+		(offset
+			(xyz 0 0 7.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

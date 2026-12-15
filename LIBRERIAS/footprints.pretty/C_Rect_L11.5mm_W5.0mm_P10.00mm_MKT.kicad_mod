@@ -1,0 +1,190 @@
+(footprint "C_Rect_L11.5mm_W5.0mm_P10.00mm_MKT"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "C, Rect series, Radial, pin pitch=10.00mm, length*width=11.5*5mm^2, Capacitor, https://en.tdk.eu/inf/20/20/db/fc_2009/MKT_B32560_564.pdf")
+	(tags "C Rect series Radial pin pitch 10.00mm length 11.5mm width 5mm Capacitor")
+	(property "Reference" "REF**"
+		(at 5 -3.75 0)
+		(layer "F.SilkS")
+		(uuid "a80f4d75-59e5-4bbc-a566-2d3639dae600")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" ".33μF"
+		(at 5 3.75 0)
+		(layer "F.Fab")
+		(uuid "52271efa-08c2-4dc9-a007-21750ba8a727")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "12cb3aff-fc48-4499-a9f4-3a31629872ac")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Unpolarized capacitor"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bed21cdf-3357-482e-b919-7b59976c2cc1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "capacitor/THT/other"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c4f1c2c9-8307-42b4-87a8-499df3a85633")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "C_*")
+	(sheetname "/")
+	(sheetfile "PAUTA_PROJECT.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.87 -2.62)
+		(end 10.87 -2.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4b343956-78b3-450d-abe5-9878ef0e5cb7")
+	)
+	(fp_line
+		(start -0.87 -0.57)
+		(end -0.87 -2.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ae65be89-a95d-4541-89a1-3fc79173b379")
+	)
+	(fp_line
+		(start -0.87 2.62)
+		(end -0.87 0.57)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "49cd2397-d5d3-4c32-9ae5-be2ca7067dab")
+	)
+	(fp_line
+		(start 10.87 -2.62)
+		(end 10.87 -0.57)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "69d4ac2e-3158-43c5-b4a9-6e881be78461")
+	)
+	(fp_line
+		(start 10.87 0.57)
+		(end 10.87 2.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6484e455-9ee7-4b6d-b3b3-1bf00411b0d3")
+	)
+	(fp_line
+		(start 10.87 2.62)
+		(end -0.87 2.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6f0a9409-c545-4a82-9bc4-0bbdc43c5f68")
+	)
+	(fp_rect
+		(start -1.05 -2.75)
+		(end 11.05 2.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "552b805b-0c55-439f-b674-831ca9df9b85")
+	)
+	(fp_rect
+		(start -0.75 -2.5)
+		(end 10.75 2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "ac9cb06f-24ae-4b16-827f-46b2e04c426a")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 5 0 0)
+		(layer "F.Fab")
+		(uuid "b967d305-ee98-40c6-847f-248733961aac")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "24f72f3b-ee68-4a46-9cf6-250a0567fa79")
+	)
+	(pad "2" thru_hole circle
+		(at 10 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "931bb351-c359-46be-afc5-5e6e3d1d3f90")
+	)
+	(embedded_fonts no)
+	(model "D:/PROYECTO MOTOR/LIBRERIAS/3dmodels/C_Rect_L11.5mm_W5.0mm_P10.00mm_MKT.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
